@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>NSLocationWhenInUseUsageDescription</key><string>Usamos tu ubicación para mostrar qué tan cerca está tu entrega.</string>
+<key>NSLocationAlwaysAndWhenInUseUsageDescription</key><string>Si lo permites, te avisaremos cuando tu repartidor se acerque, aun con la app cerrada.</string>
+<key>UIBackgroundModes</key><array><string>location</string></array>
+</dict></plist>

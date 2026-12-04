@@ -1,0 +1,17 @@
+name: Android
+on:
+  push:
+    tags: ["v*"]
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment: produccion
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: "17"}
+      - run: ./gradlew test lint
+      - run: bundle exec fastlane android beta
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}

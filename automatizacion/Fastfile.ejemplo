@@ -1,0 +1,13 @@
+platform :android do
+  lane :beta do
+    gradle(task: "bundle", build_type: "Release")
+    upload_to_play_store(track: "internal")
+  end
+end
+platform :ios do
+  lane :beta do
+    match(type: "appstore", readonly: true)
+    build_app(scheme: "LogiRutaCliente")
+    upload_to_testflight
+  end
+end
