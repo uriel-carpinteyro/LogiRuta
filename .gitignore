@@ -1,0 +1,7 @@
+*.jks
+*.keystore
+*.p12
+*.p8
+*.mobileprovision
+.env
+build/
